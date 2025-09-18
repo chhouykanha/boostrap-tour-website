@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Grey+Qo&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/custom/custom.css">
+  <link rel="stylesheet" href="./assets/icons/bootstrap-icons.min.css">
+</head>
+<body>
+      <div class="bg-primary text-white text-center py-1">
+    <p class="mb-0">Welcome to Master Travel! Explore the world with us.</p>
+
+  </div>
+
+  <nav class="navbar border-bottom navbar-expand-lg bg-white">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" alt="Logo" width="30" height="24"
+          class="d-inline-block align-text-top">
+        <span class="">Master Travel</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./tours.html">Tours</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="./contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+        </ul>
+        <button type="button" class="btn btn-primary ">
+          <i class="bi bi-person"></i>
+          Login
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+
+     <!-- Hero Section -->
+  <section class="hero-section">
+    <div>
+      <h1 class="hero-title">Contact Us</h1>
+      <p class="hero-subtitle">
+        Learn more about our mission, vision, and the dedicated team behind Master Travel.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+
+      <!-- Grid Layout -->
+      <div class="row g-4 justify-content-center">
+        <!-- Left Column - Form -->
+        <div class="col-lg-6 col-md-10">
+          <div class="bg-white p-4 border rounded-3">
+            <form action="#" method="POST">
+              <!-- Name Field -->
+              <div class="mb-3">
+                <label for="name" class="form-label fw-bold">Your Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name" required />
+              </div>
+
+              <!-- Email Field -->
+              <div class="mb-3">
+                <label for="email" class="form-label fw-bold">Your Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" required />
+              </div>
+
+              <!-- Message Field -->
+              <div class="mb-3">
+                <label for="message" class="form-label fw-bold">Your Message</label>
+                <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary w-100 mt-3">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <footer class="text-center py-4 bg-dark text-white">
+        Copyright &copy; 2024 Master Travel. All rights reserved.
+  </footer>
+  <script src="./assets/jquery.min.js"></script>
+  <script src="./assets/js/bootstrap.min.js"></script>
+</body>
+</html>

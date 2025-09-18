@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Custom Colors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Grey+Qo&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/custom/custom.css">
+  <link rel="stylesheet" href="./assets/icons/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+  <div class="bg-primary border-bottom text-white text-center py-1">
+    <p class="mb-0">Welcome to Master Travel! Explore the world with us.</p>
+
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" alt="Logo" width="30" height="24"
+          class="d-inline-block align-text-top">
+        <span class="">Master Travel</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./tours.html">Tours</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+        </ul>
+        <button type="button" class="btn btn-primary ">
+          <i class="bi bi-person"></i>
+          Login
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <section style="background-image: url('https://media.tacdn.com/media/photo-m/1280/2a/68/f6/c1/caption.jpg'); height: 100vh; background-position: center; background-size: cover;"
+    class=" bg-primary d-flex align-items-center">
+    <div class="container">
+        <!-- Main Title -->
+        <h1 class="display-2 text-center text-white fw-bold mb-2 grey-qo-font">Discover The Cambodia!</h1>
+        <h2 class="display-3 text-center text-white fw-bold mb-4">Find Your Destination Today!</h2>
+
+        <!-- Search Form -->
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-md-10">
+                <div class="bg-white p-4 rounded-4 shadow-sm">
+                    <form class="row g-3 align-items-center justify-content-between">
+                        <!-- Destination Dropdown -->
+                        <div class="col-md-3 col-sm-6">
+                            <label for="destination" class="form-label fw-bold text-dark">Destination</label>
+                            <select name="destination" id="destination" class="form-select w-100">
+                                <option value="">Select a destination</option>
+                                <option value="paris">Paris</option>
+                                <option value="new-york">New York</option>
+                                <option value="tokyo">Tokyo</option>
+                                <option value="london">London</option>
+                            </select>
+                        </div>
+
+                        <!-- Check-In Date -->
+                        <div class="col-md-2 col-sm-6">
+                            <label for="checkin" class="form-label fw-bold text-dark">Check-In</label>
+                            <input type="date" class="form-control w-100" id="checkin">
+                        </div>
+
+                        <!-- Check-Out Date -->
+                        <div class="col-md-2 col-sm-6">
+                            <label for="checkout" class="form-label fw-bold text-dark">Check-Out</label>
+                            <input type="date" class="form-control w-100" id="checkout">
+                        </div>
+
+                        <!-- Guests Input -->
+                        <div class="col-md-2 col-sm-6">
+                            <label for="guest" class="form-label fw-bold text-dark">Guests</label>
+                            <input type="number" class="form-control w-100" id="guest" min="1" value="1">
+                        </div>
+
+                        <!-- Search Button -->
+                        <div class="col-md-2 col-sm-6 d-grid">
+                            <label for="search" class="form-label text-white">Search</label>
+                            <button type="submit" class="btn btn-primary w-100 h-100">Search</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Header Section -->
+  <div class="container my-5 text-center">
+    <h1>Cambodia The land of wonder</h1>
+    <p class="mt-3 mb-4">Our Amazing Featured Tour Package</p>
+  </div>
+
+  <!-- Tour Cards Grid -->
+<div class="container">
+  <div class="row g-4">
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="card border">
+        <img src="https://kampatour.com/pic/blog/images/image6(35).jpg" class="card-img-top" alt="Dubai Beach">
+        <div class="card-body">
+          <p class="location"><i class="bi bi-geo-alt-fill"></i> Phnom Penh, Cambodia</p>
+          <h5 class="tour-title">Discover the Charm of Riverside City</h5>
+          <p class="mb-2">From <span class="tour-price">$150</span></p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="duration"><i class="bi bi-clock"></i> 4 Days</span>
+            <span class="rating">
+              <i class="bi bi-star-fill"></i> 4.3 (08 Reviews)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="card border">
+        <img src="https://i0.wp.com/www.cambodialifestyle.com/wp-content/uploads/2024/04/Siem-Reap-1.jpg" class="card-img-top" alt="Siem Reap">
+        <div class="card-body">
+          <p class="location"><i class="bi bi-geo-alt-fill"></i> Siem Reap, Cambodia</p>
+          <h5 class="tour-title">Angkor Wat Sunrise & Temple Tour</h5>
+          <p class="mb-2">From <span class="tour-price">$180</span></p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="duration"><i class="bi bi-clock"></i> 3 Days</span>
+            <span class="rating">
+              <i class="bi bi-star-fill"></i> 4.9 (25 Reviews)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="card border">
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/665700220.jpg?k=d4c02c3cbd4af329a37ddaad88fbd3543cf10a6ee748d5fe1357e8c92e11fb64&o=&hp=1" class="card-img-top" alt="Koh Rong">
+        <div class="card-body">
+          <p class="location"><i class="bi bi-geo-alt-fill"></i> Koh Rong, Cambodia</p>
+          <h5 class="tour-title">Tropical Island Escape with Snorkeling</h5>
+          <p class="mb-2">From <span class="tour-price">$320</span></p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="duration"><i class="bi bi-clock"></i> 6 Days</span>
+            <span class="rating">
+              <i class="bi bi-star-fill"></i> 4.6 (12 Reviews)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="card border">
+        <img src="https://visitlocaltravel.com/blog/wp-content/uploads/2024/03/Pursat-Province.png" class="card-img-top" alt="Pursat">
+        <div class="card-body">
+          <p class="location"><i class="bi bi-geo-alt-fill"></i> Pursat, Cambodia</p>
+          <h5 class="tour-title">Hidden Waterfalls & Countryside Tour</h5>
+          <p class="mb-2">From <span class="tour-price">$200</span></p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="duration"><i class="bi bi-clock"></i> 5 Days</span>
+            <span class="rating">
+              <i class="bi bi-star-fill"></i> 4.8 (18 Reviews)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="card border">
+        <img src="https://www.mondulkiriproject.org/wp-content/uploads/2019/06/Ratanakiri.jpg" class="card-img-top" alt="Ratanakiri">
+        <div class="card-body">
+          <p class="location"><i class="bi bi-geo-alt-fill"></i> Ratanakiri, Cambodia</p>
+          <h5 class="tour-title">Jungle Trekking & Crystal Lake Adventure</h5>
+          <p class="mb-2">From <span class="tour-price">$270</span></p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="duration"><i class="bi bi-clock"></i> 7 Days</span>
+            <span class="rating">
+              <i class="bi bi-star-fill"></i> 4.7 (22 Reviews)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="card border">
+        <img src="https://cambodia-travelpartner.com/wp-content/themes/yootheme/cache/32/Mondulkiri-32b288be.jpeg" class="card-img-top" alt="Mondulkiri">
+        <div class="card-body">
+          <p class="location"><i class="bi bi-geo-alt-fill"></i> Mondulkiri, Cambodia</p>
+          <h5 class="tour-title">Elephant Sanctuary & Mountain Trek</h5>
+          <p class="mb-2">From <span class="tour-price">$310</span></p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="duration"><i class="bi bi-clock"></i> 8 Days</span>
+            <span class="rating">
+              <i class="bi bi-star-fill"></i> 4.9 (16 Reviews)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="d-flex justify-content-center my-5">
+    <a href="" class="btn text-uppercase btn-outline-primary">See more tours</a>
+  </div>
+</div>
+
+
+  <footer class="text-center py-4 bg-dark text-white">
+        Copyright &copy; 2024 Master Travel. All rights reserved.
+  </footer>
+  <script src="./assets/jquery.min.js"></script>
+  <script src="./assets/js/bootstrap.min.js"></script>
+</body>
+
+</html>
